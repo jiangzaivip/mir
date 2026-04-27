@@ -19,3 +19,7 @@ pnpm-debug.log*
 # Rust build outputs
 server/target/
 target/
+
+# Generated Mir asset directories (kept locally/deployed, not committed)
+public/assets/mir/
+dist/assets/mir/
