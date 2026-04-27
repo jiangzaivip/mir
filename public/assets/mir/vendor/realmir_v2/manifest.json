@@ -1,0 +1,8 @@
+{
+  "name": "realmir_v2_original_style_matched_assets",
+  "license": "Project-local original derivative-free procedural artwork; not official Mir/Mir2 ripped resources.",
+  "note": "Dark Mir-like silhouettes generated from scratch: warrior heavy armor, mage robe/staff, taoist robe/talisman, horned demon, skeleton archer, spider beast.",
+  "role_strips": 144,
+  "monster_strips": 96,
+  "dimensions": "1536x192 strips, 8 frames of 192x192, transparent WebP argb"
+}

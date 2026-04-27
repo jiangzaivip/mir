@@ -1,0 +1,215 @@
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  place-items: center;
+  padding: clamp(24px, 4vw, 52px);
+  overflow: hidden;
+}
+
+.page-bg {
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 20%, rgba(255, 92, 0, .28), transparent 24%),
+    radial-gradient(circle at 18% 58%, rgba(255, 120, 0, .24), transparent 16%),
+    radial-gradient(circle at 82% 58%, rgba(255, 120, 0, .22), transparent 16%),
+    linear-gradient(180deg, #17191f 0%, #080808 52%, #170b07 100%);
+}
+
+.login-page.page-bg {
+  background:
+    linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.48)),
+    url('/assets/mir/backgrounds/login-fortress.webp') center / cover no-repeat,
+    linear-gradient(180deg, #17191f 0%, #080808 52%, #170b07 100%);
+}
+
+.page-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(115deg, transparent 0 44%, rgba(255, 124, 16, .08) 45%, transparent 47%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.03) 0 1px, transparent 1px 120px);
+  opacity: .5;
+  pointer-events: none;
+}
+
+.page-bg::after {
+  content: '';
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  bottom: -10%;
+  height: 34%;
+  background:
+    radial-gradient(circle at 12% 65%, rgba(255, 72, 0, .35), transparent 11%),
+    radial-gradient(circle at 86% 58%, rgba(255, 94, 0, .3), transparent 10%),
+    repeating-linear-gradient(13deg, #211714 0 28px, #110d0c 29px 58px);
+  clip-path: polygon(0 26%, 100% 12%, 100% 100%, 0 100%);
+  opacity: .82;
+}
+
+.fortress { position: absolute; bottom: 18%; width: 28vw; height: 50vh; opacity: .28; background: linear-gradient(180deg, #242323, #080808); filter: drop-shadow(0 0 20px rgba(255, 88, 0, .18)); clip-path: polygon(8% 100%, 8% 36%, 17% 36%, 17% 20%, 24% 20%, 24% 5%, 31% 20%, 40% 20%, 40% 42%, 52% 42%, 52% 25%, 60% 25%, 60% 12%, 69% 26%, 80% 26%, 80% 100%); }
+.fortress-left { left: 0; transform: scaleX(-1); }
+.fortress-right { right: 0; }
+.hell-gate { position: absolute; left: 50%; bottom: 18%; width: min(520px, 56vw); height: 46vh; transform: translateX(-50%); border: 3px solid rgba(95,56,29,.7); border-bottom: 0; border-radius: 48% 48% 0 0; background: radial-gradient(circle at 50% 28%, rgba(255,91,0,.18), transparent 24%), linear-gradient(180deg, rgba(34,32,31,.75), rgba(5,5,5,.88)); box-shadow: inset 0 0 80px rgba(0,0,0,.9), 0 0 90px rgba(255,74,0,.14); animation: gateBreath 3.4s ease-in-out infinite; }
+@keyframes gateBreath { 0%,100% { filter: brightness(1); } 50% { filter: brightness(1.18); } }
+.gate-eye { position: absolute; top: 26%; width: 22px; height: 11px; border-radius: 50%; background: #ff7a1d; box-shadow: 0 0 25px #ff3d00; animation: eyePulse 1.8s infinite; }
+@keyframes eyePulse { 50% { transform: scaleX(1.35); box-shadow: 0 0 35px #ff3d00; } }
+.left-eye { left: 43%; } .right-eye { right: 43%; }
+.chain { position: absolute; width: 36vw; height: 8px; background: repeating-linear-gradient(90deg, #201b19 0 12px, #67513c 13px 21px); opacity: .55; }
+.chain-a { left: -5vw; top: 26%; transform: rotate(-18deg); } .chain-b { right: -5vw; top: 28%; transform: rotate(18deg); }
+.brazier { position: absolute; bottom: 19%; width: 92px; height: 80px; border-radius: 50% 50% 12px 12px; background: radial-gradient(circle at 50% 10%, #fff0a8, #ff6817 28%, #3b0904 58%, #100806); box-shadow: 0 0 60px #ff4d00; animation: fireShake 1.2s ease-in-out infinite; }
+@keyframes fireShake { 50% { transform: translateY(-3px) scale(1.04); } }
+.brazier-left { left: 14%; } .brazier-right { right: 14%; }
+
+.game-brand { position: relative; z-index: 1; text-align: center; margin-bottom: 24px; }
+.demon-mark { color: #bb2715; text-shadow: 0 0 24px #ff6900; font-size: 42px; line-height: 1; }
+.game-brand h1 { margin: 0; font-size: clamp(54px, 9vw, 112px); letter-spacing: .12em; color: #ffd172; -webkit-text-stroke: 2px #52250c; text-shadow: 0 6px 0 #4b1309, 0 0 26px #ff6500, 0 0 70px rgba(255, 68, 0, .75); }
+.game-brand p { color: #e8b86b; font-weight: 700; letter-spacing: .24em; margin: 8px 0 0; }
+
+.login-card { z-index: 1; width: min(430px, 92vw); padding: 42px 34px 30px; display: grid; gap: 16px; backdrop-filter: blur(2px); }
+.login-form { display: grid; gap: 16px; }
+.login-card__gem { position: absolute; top: -18px; left: 50%; transform: translateX(-50%); color: #ffda84; text-shadow: 0 0 18px #ff3c00; }
+.login-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: -10px; font-size: 13px; color: #9f7d52; }
+.login-tabs span { padding: 7px 4px; text-align: center; border-bottom: 1px solid rgba(210,151,76,.25); }
+.login-tabs .active { color: #ffd486; border-color: #d79e4c; text-shadow: 0 0 12px #ff5c00; }
+.password-line, .server-wrap { position: relative; }
+.password-line .fantasy-input { padding-right: 58px; }
+.eye-btn { position: absolute; right: 10px; top: 8px; bottom: 8px; width: 38px; border: 0; border-left: 1px solid rgba(210,151,76,.5); background: transparent; color: #cfa66c; cursor: pointer; }
+.server-select { height: 54px; width: 100%; display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 10px; padding: 0 16px; background: rgba(4, 4, 5, .72); color: #eac68c; border: 1px solid rgba(190, 135, 69, .72); border-radius: 9px; font: inherit; text-align: left; }
+.server-select.open { border-color: #ffd486; box-shadow: 0 0 18px rgba(255,91,0,.25); }
+.server-select strong { color: #fff3c8; font-size: 14px; }
+.server-list { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 5; display: grid; gap: 6px; padding: 8px; background: rgba(9,7,6,.96); border: 1px solid rgba(218,162,82,.7); border-radius: 10px; box-shadow: 0 12px 35px rgba(0,0,0,.55); }
+.server-list button { display: flex; justify-content: space-between; gap: 10px; padding: 10px; color: #e7c18a; background: rgba(255,255,255,.03); border: 1px solid transparent; border-radius: 8px; cursor: pointer; }
+.server-list button.selected, .server-list button:hover { border-color: #d79e4c; background: rgba(121,45,14,.42); }
+.server-list span { color: #8cff9a; font-size: 12px; }
+.server-status { display: flex; justify-content: space-between; align-items: center; color: #d5b884; font-size: 14px; padding: 2px 4px; }
+.server-status i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #41ff75; box-shadow: 0 0 12px #41ff75; margin-right: 8px; }
+.server-status i.status-busy { background: #ffbb34; box-shadow: 0 0 12px #ffbb34; }
+.server-status i.status-maintenance { background: #777; box-shadow: none; }
+.server-status strong { color: #41ff75; }
+.login-message { color: #ffcf80; font-size: 13px; text-align: center; min-height: 18px; text-shadow: 0 0 10px rgba(255, 94, 0, .45); }
+.enter-button { width: 100%; margin-top: 8px; }
+.login-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.announcement { z-index: 1; width: min(980px, 94vw); min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 10px 18px; color: #e8c78c; background: rgba(11, 8, 7, .82); border: 1px solid rgba(219, 161, 77, .65); box-shadow: 0 0 0 2px rgba(67, 35, 15, .8); }
+.announcement button { color: #ffd37c; white-space: nowrap; border: 0; background: transparent; font: inherit; font-weight: 900; cursor: pointer; }
+.ember { position: absolute; border-radius: 50%; background: #ff6a00; box-shadow: 0 0 28px #ff6a00; opacity: .45; animation: emberRise 4s ease-in-out infinite; }
+.ember-a { width: 10px; height: 10px; left: 22%; top: 28%; }
+.ember-b { width: 7px; height: 7px; right: 26%; bottom: 32%; animation-delay: .8s; }
+.ember-c { width: 5px; height: 5px; left: 67%; top: 18%; animation-delay: 1.3s; }
+.ember-d { width: 8px; height: 8px; left: 42%; bottom: 24%; animation-delay: 2s; }
+.ember-e { width: 6px; height: 6px; right: 18%; top: 48%; animation-delay: 2.8s; }
+@keyframes emberRise { 50% { transform: translateY(-18px); opacity: .9; } }
+.login-modal { position: absolute; inset: 0; z-index: 10; display: grid; place-items: center; background: rgba(0,0,0,.58); }
+.login-modal-card { width: min(520px, 90vw); padding: 34px; color: #e8c78c; }
+.login-modal-card h2 { margin-top: 0; color: #ffd486; }
+.modal-close { position: absolute; right: 14px; top: 10px; border: 0; background: transparent; color: #ffd486; font-size: 28px; cursor: pointer; }
+
+@media (orientation: landscape) {
+  .login-page { grid-template-rows: auto auto auto; }
+  .game-brand h1 { font-size: clamp(52px, 6vw, 90px); }
+  .login-card { width: 400px; }
+}
+
+@media (max-width: 680px) {
+  .login-page {
+    width: 100vw;
+    height: 100dvh;
+    min-height: 100dvh;
+    grid-template-rows: auto auto;
+    align-content: center;
+    justify-items: center;
+    gap: 10px;
+    padding: 10px 14px calc(env(safe-area-inset-bottom) + 12px);
+    overflow: hidden;
+  }
+  .login-page.page-bg { background-position: center top; }
+  .fortress, .hell-gate, .chain, .brazier { pointer-events: none; }
+  .brazier { width: 46px; height: 42px; bottom: 10%; opacity: .62; }
+  .fortress { width: 54vw; height: 34vh; bottom: 9%; opacity: .32; }
+  .hell-gate { width: 86vw; height: 36vh; bottom: 10%; opacity: .72; }
+  .chain-a { top: 18%; }
+  .chain-b { top: 20%; }
+  .game-brand {
+    width: 100%;
+    margin: 0;
+    transform: translateX(.06em);
+  }
+  .demon-mark { font-size: 22px; }
+  .game-brand h1 {
+    font-size: clamp(38px, 13vw, 58px);
+    letter-spacing: .08em;
+    -webkit-text-stroke: 1px #52250c;
+    line-height: .98;
+  }
+  .game-brand p {
+    margin-top: 5px;
+    font-size: 12px;
+    letter-spacing: .14em;
+  }
+  .login-card {
+    width: min(360px, calc(100vw - 28px));
+    max-height: calc(100dvh - 126px - env(safe-area-inset-bottom));
+    padding: 26px 18px 18px;
+    gap: 10px;
+    overflow: visible;
+    justify-self: center;
+  }
+  .login-card__gem { top: -13px; font-size: 18px; }
+  .login-form { gap: 10px; }
+  .login-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px;
+    margin-top: -4px;
+    font-size: 12px;
+  }
+  .login-tabs span { padding: 4px 1px; white-space: nowrap; }
+  .fantasy-input, .server-select { height: 44px; border-radius: 8px; }
+  .fantasy-input { gap: 8px; padding: 0 12px; }
+  .fantasy-input__icon { width: 18px; }
+  .password-line .fantasy-input { padding-right: 50px; }
+  .eye-btn { top: 6px; bottom: 6px; right: 7px; width: 34px; }
+  .server-select {
+    grid-template-columns: minmax(90px, 1fr) auto 12px;
+    gap: 6px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .server-select strong { font-size: 12px; }
+  .server-status { font-size: 12px; padding: 0 2px; }
+  .login-message { min-height: 14px; font-size: 11px; line-height: 1.2; }
+  .enter-button {
+    height: 46px;
+    margin-top: 0;
+    padding: 0 18px;
+    font-size: 18px;
+    touch-action: manipulation;
+  }
+  .login-actions { gap: 8px; }
+  .login-actions .fantasy-button--secondary {
+    height: 36px;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+  .announcement { display: none; }
+  .login-modal-card { width: min(92vw, 360px); padding: 22px; }
+}
+
+@media (max-width: 380px), (max-height: 720px) {
+  .login-page { gap: 7px; padding-top: 6px; }
+  .demon-mark { display: none; }
+  .game-brand h1 { font-size: clamp(32px, 11vw, 46px); }
+  .game-brand p { font-size: 10px; margin-top: 3px; }
+  .login-card {
+    max-height: calc(100dvh - 92px - env(safe-area-inset-bottom));
+    padding: 21px 14px 14px;
+    gap: 8px;
+  }
+  .login-form { gap: 8px; }
+  .login-tabs { font-size: 11px; }
+  .fantasy-input, .server-select { height: 39px; }
+  .server-status { font-size: 11px; }
+  .enter-button { height: 42px; font-size: 16px; }
+  .login-actions .fantasy-button--secondary { height: 32px; font-size: 11px; }
+}

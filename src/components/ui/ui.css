@@ -1,0 +1,87 @@
+.fantasy-panel {
+  position: relative;
+  background: linear-gradient(180deg, rgba(26, 18, 14, .92), rgba(8, 7, 7, .88));
+  border: 1px solid rgba(229, 166, 71, .7);
+  box-shadow: 0 0 0 2px rgba(72, 39, 18, .9), inset 0 0 35px rgba(255, 92, 0, .09), 0 18px 60px rgba(0, 0, 0, .65);
+  border-radius: 14px;
+}
+
+.fantasy-panel::before,
+.fantasy-panel::after {
+  content: '';
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-color: #f0b35c;
+  pointer-events: none;
+}
+
+.fantasy-panel::before { left: 8px; top: 8px; border-left: 2px solid; border-top: 2px solid; }
+.fantasy-panel::after { right: 8px; bottom: 8px; border-right: 2px solid; border-bottom: 2px solid; }
+
+.fantasy-panel__title {
+  color: #ffd98b;
+  text-align: center;
+  letter-spacing: .18em;
+  font-weight: 800;
+  text-shadow: 0 0 12px rgba(255, 111, 0, .75);
+}
+
+.fantasy-button {
+  border: 1px solid rgba(255, 205, 112, .86);
+  color: #ffe6aa;
+  font-weight: 800;
+  letter-spacing: .08em;
+  cursor: pointer;
+  text-shadow: 0 2px 3px #260500;
+  transition: transform .15s ease, filter .15s ease;
+  font-family: inherit;
+}
+
+.fantasy-button:hover { transform: translateY(-1px); filter: brightness(1.12); }
+.fantasy-button:active { transform: translateY(1px); }
+
+.fantasy-button--primary {
+  background: linear-gradient(180deg, #d34224, #7d120d 60%, #360705);
+  box-shadow: inset 0 2px 0 rgba(255, 220, 160, .35), 0 0 26px rgba(255, 60, 0, .42);
+  border-radius: 12px;
+  padding: 16px 28px;
+  font-size: 22px;
+}
+
+.fantasy-button--secondary {
+  background: linear-gradient(180deg, #3a2d25, #15100d);
+  border-radius: 10px;
+  padding: 11px 18px;
+  font-size: 15px;
+}
+
+.fantasy-button--round {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #3b2417, #100b09 70%);
+  font-size: 13px;
+}
+
+.fantasy-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+  background: rgba(4, 4, 5, .72);
+  border: 1px solid rgba(190, 135, 69, .72);
+  border-radius: 9px;
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, .8);
+}
+
+.fantasy-input__icon { color: #d9ad70; width: 22px; text-align: center; }
+.fantasy-input input { flex: 1; border: 0; outline: 0; background: transparent; color: #fff1d2; font: inherit; min-width: 0; }
+.fantasy-input input::placeholder { color: rgba(255, 225, 184, .55); }
+
+.stat-bar { display: grid; gap: 5px; }
+.stat-bar__row { display: flex; justify-content: space-between; color: #f4d7a0; font-size: 14px; }
+.stat-bar__row strong { color: #fff; }
+.stat-bar__track { height: 9px; background: #070707; border: 1px solid rgba(198, 143, 74, .45); border-radius: 99px; overflow: hidden; }
+.stat-bar__fill { height: 100%; box-shadow: 0 0 12px currentColor; }

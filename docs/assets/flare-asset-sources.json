@@ -1,0 +1,12 @@
+{
+  "name": "Flare legally licensed isometric actor replacement batch",
+  "source": "https://github.com/flareteam/flare-game and https://opengameart.org/content/isometric-hero-and-heroine",
+  "license": "CC-BY 3.0 for Clint Bellanger / Flare art assets; attribution required. Used as legal open-source replacement, not official Legend/Mir ripped art.",
+  "author": "Clint Bellanger / Flare team",
+  "outputs": {
+    "role_strips": 144,
+    "monster_strips": 96,
+    "static_previews": 6
+  },
+  "notes": "Converted source layered PNG atlases and Flare animation frame metadata into 1536x192 WebP strips; darkened/contrast-stylized for Mir-like preview."
+}

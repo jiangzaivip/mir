@@ -1,0 +1,55 @@
+{
+  "equipment": {
+    "source": "OpenGameArt Epic RPG Equipment Free",
+    "url": "https://opengameart.org/content/epic-rpg-equipment",
+    "license": "CC0/public-domain as listed on source page",
+    "files": [
+      "mir-real-sword.png",
+      "mir-real-hammer.png",
+      "mir-real-robe.png",
+      "mir-real-light-armor.png",
+      "mir-real-helm.png",
+      "mir-real-hood.png",
+      "mir-real-bracelet.png",
+      "mir-real-glove.png",
+      "mir-real-belt.png",
+      "mir-real-boots.png",
+      "mir-real-wand.png"
+    ]
+  },
+  "fx": {
+    "source": "OpenGameArt 2D Spell Effects",
+    "url": "https://opengameart.org/content/2d-spell-effects",
+    "license": "CC0/public-domain as listed on source page",
+    "files": [
+      "oga-sword-fire-strip.webp",
+      "oga-fireball-strip.webp",
+      "oga-lightning-ball-strip.webp",
+      "oga-ground-rain-strip.webp",
+      "oga-black-explosion-strip.webp"
+    ]
+  },
+  "mir_reference_findings": [
+    {
+      "repo": "c-zhuo/Mir2",
+      "url": "https://github.com/c-zhuo/Mir2",
+      "license": "No license detected by GitHub; treat as reference only, do not copy assets into production."
+    },
+    {
+      "repo": "GraphicsPop/mir2",
+      "url": "https://github.com/GraphicsPop/mir2",
+      "license": "No license detected by GitHub; official public Crystal source reference only unless asset rights are confirmed."
+    },
+    {
+      "repo": "mirbeta/OpenMir2",
+      "url": "https://github.com/mirbeta/OpenMir2",
+      "license": "MIT for code repository; Images folder appears to be screenshots/reference, not a clear sprite asset pack."
+    },
+    {
+      "repo": "XadillaX/wil-viewer",
+      "url": "https://github.com/XadillaX/wil-viewer",
+      "license": "MIT for WIL viewer code; useful for tooling, not itself a production asset pack."
+    }
+  ],
+  "note": "Collected third-party open assets as safer replacements/reference for Mir-like equipment and combat FX. Avoid direct use of official Legend/Mir ripped assets unless explicit rights are confirmed."
+}

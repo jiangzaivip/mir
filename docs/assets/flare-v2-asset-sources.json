@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/flareteam/flare-game/tree/master/mods/fantasycore",
+  "license": "CC-BY 3.0 / GPL as documented by Flare project; used here as CC-BY 3.0 art replacement with attribution",
+  "author": "Clint Bellanger and Flare contributors",
+  "outputs": "flare_v2 foot-anchored role and monster strips; replaces local generated fake overlays for visible actors",
+  "role_strips": 144,
+  "monster_strips": 96,
+  "note": "Legal open-source isometric RPG sprites, not official Legend/Mir ripped assets."
+}

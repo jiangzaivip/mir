@@ -1,0 +1,21 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local agent / editor state
+.codex
+.codex/
+
+# Vite / TS cache
+.vite/
+*.tsbuildinfo
+
+# Rust build outputs
+server/target/
+target/

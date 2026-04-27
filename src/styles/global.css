@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; width: 100%; min-height: 100%; }
+html { height: 100%; overflow: hidden; }
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  background: #050505;
+  color: #f3d8a2;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', Arial, sans-serif;
+  overflow: hidden;
+  touch-action: manipulation;
+}
+button, input { font: inherit; }
